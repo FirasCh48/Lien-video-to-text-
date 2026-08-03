@@ -1,0 +1,10 @@
+{
+  "name": "مفرّغ الفيديوهات الذكي | AI Video & Audio Transcriber",
+  "description": "تطبيق تفريغ الصوت والفيديو من أي رابط (إنستغرام، تيك توك، يوتيوب، فايسبوك) باستخدام yt-dlp و ffmpeg والذكاء الاصطناعي مع دعم ملفات cookies.txt لتجاوز حظر الـ Anti-Bot.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
